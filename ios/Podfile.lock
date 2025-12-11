@@ -1,0 +1,29 @@
+PODS:
+  - Bugsnag (6.33.1)
+  - bugsnag_flutter (0.0.1):
+    - Bugsnag (= 6.33.1)
+    - Flutter
+  - Flutter (1.0.0)
+
+DEPENDENCIES:
+  - bugsnag_flutter (from `.symlinks/plugins/bugsnag_flutter/ios`)
+  - Flutter (from `Flutter`)
+
+SPEC REPOS:
+  trunk:
+    - Bugsnag
+
+EXTERNAL SOURCES:
+  bugsnag_flutter:
+    :path: ".symlinks/plugins/bugsnag_flutter/ios"
+  Flutter:
+    :path: Flutter
+
+SPEC CHECKSUMS:
+  Bugsnag: d18997d2f7d437879752a9f938d1e7fe54df0a6a
+  bugsnag_flutter: 837a55adf6451ca88fb085aff6c3285ca70ccba0
+  Flutter: cabc95a1d2626b1b06e7179b784ebcf0c0cde467
+
+PODFILE CHECKSUM: 3c63482e143d1b91d2d2560aee9fb04ecc74ac7e
+
+COCOAPODS: 1.16.2
